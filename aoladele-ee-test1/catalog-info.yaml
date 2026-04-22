@@ -1,0 +1,16 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: aoladele-ee-test1
+  description: aoladele-ee-test1 for the testathon
+  tags:
+    - execution-environment
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+    backstage.io/managed-by-location: github.com?repo=aoladele-made-this-testathon&owner=test-ee-builder-repos-1
+    ansible.io/scm-provider: github
+    backstage.io/source-template: template:default/ansible-execution-environment-builder-start-from-scratch
+spec:
+  type: execution-environment
+  owner: user:default/portal-user
+  lifecycle: production
